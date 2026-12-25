@@ -4,11 +4,11 @@
 
 **B.Tech CSE Student @ SR University | Full-Stack Developer | Cloud & AI Enthusiast**
 
-Building practical student tools, serverless cloud apps, and local AI assistants under **[HKP Hub](https://github.com/devbyhkp)**.
+Building practical student tools, serverless cloud apps, and local AI assistants under **[HKP Hub]([https://github.com/devbyhkp](https://github.com/hkphub))**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-devbyhkp-181717?style=for-the-badge&logo=github)](https://github.com/devbyhkp)
+[![GitHub](https://img.shields.io/badge/GitHub-devbyhkp-181717?style=for-the-badge&logo=github)]([https://github.com/devbyhkp](https://github.com/hkphub))
 <!-- Replace with your actual LinkedIn / Portfolio / Email links later -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/your-username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harshithpathipaka?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel)](https://your-portfolio-link.vercel.app)
 
 </div>
