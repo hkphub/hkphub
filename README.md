@@ -59,16 +59,7 @@ Building practical student tools, serverless cloud apps, and local AI assistants
 
 ---
 
-### 📊 GitHub Stats
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=devbyhkp&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=devbyhkp&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
 
 <div align="center">
   <sub>Thanks for visiting! Feel free to star ⭐ a repo or reach out to collaborate.</sub>
